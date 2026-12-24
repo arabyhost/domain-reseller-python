@@ -10,7 +10,7 @@ Sell domain names from your own Python app. This is the official client of the [
 - Errors as one exception with a stable code, and messages in English or Arabic.
 
 ```bash
-pip install arabyhost
+pip install git+https://github.com/arabyhost/domain-reseller-python
 ```
 
 ## Get a key
